@@ -4,7 +4,7 @@
 
 ScoreFolio brings a score library, offline recognition, a composer, instrument tools and music/video playback into one app. It supports English, Vietnamese and Simplified Chinese.
 
-[**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) Ã‚Â· [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
+[**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
 ## Choose your version
 
@@ -25,7 +25,7 @@ If your Home Screen app still opens a 192.168.x.x address, it is the old laptop-
 
 ## Latest improvements
 
-Windows 0.4.45 and Android 0.3.44 share the updated iPhone/browser app. Composer and playback preserve 30â€“300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.45 and Android 0.3.44 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
@@ -33,7 +33,7 @@ Recognition models and music rules are unchanged. Tiny or unclear source notatio
 
 ## Check for updates
 
-Open **Settings Ã¢â€ â€™ Update ScoreFolio** to check the latest public GitHub release. Download the Windows ZIP or Android APK from that panel. In the iPhone/browser app, choose **Update web app** to refresh at the same address and keep your local library. GitHub checking requires an internet connection; if it is unavailable, **View release** opens the public downloads page.
+Open **Settings → Update ScoreFolio** to check the latest public GitHub release. Download the Windows ZIP or Android APK from that panel. In the iPhone/browser app, choose **Update web app** to refresh at the same address and keep your local library. GitHub checking requires an internet connection; if it is unavailable, **View release** opens the public downloads page.
 
 ## Install
 
@@ -138,7 +138,7 @@ Supported score exports include **PDF, PNG, JPEG, MusicXML, MIDI and ScoreFolio 
 - Choose **My scores** to save an exported score copy inside ScoreFolio.
 - For recordings, choose **Music & video** to add audio to the media library.
 - Choose **Save to device** to use the device's save picker, share sheet or browser Downloads.
-- Earlier exports for a score can be recovered from **Export Ã¢â€ â€™ Previous exports**.
+- Earlier exports for a score can be recovered from **Export → Previous exports**.
 
 MIDI contains musical note information. Export recordings when you need an audio file.
 
@@ -190,4 +190,4 @@ Choose your instrument and explore tuning and fingering tools.
 
 ## License and commercial permission
 
-ScoreFolio original material is offered under the [ScoreFolio Personal Noncommercial License](LICENSE). Personal noncommercial use and free sharing of unmodified official copies are permitted. **Every commercial use requires the authorÃ¢â‚¬â„¢s prior written authorization. Contacting the author alone is not permission.** There are no implied commercial exceptions for trials, education, charities, incidental use or cost recovery. Contact [the author](https://github.com/doremonbuonrau) before any commercial use. Third-party components retain their own licenses and notices; mandatory legal rights and prior grants remain unaffected. This is not an open-source license.
+ScoreFolio original material is offered under the [ScoreFolio Personal Noncommercial License](LICENSE). Personal noncommercial use and free sharing of unmodified official copies are permitted. **Every commercial use requires the author’s prior written authorization. Contacting the author alone is not permission.** There are no implied commercial exceptions for trials, education, charities, incidental use or cost recovery. Contact [the author](https://github.com/doremonbuonrau) before any commercial use. Third-party components retain their own licenses and notices; mandatory legal rights and prior grants remain unaffected. This is not an open-source license.
