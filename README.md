@@ -1,0 +1,121 @@
+# ScoreFolio
+
+**Read, recognize, compose and practise music with Jianpu and Western notation.**
+
+ScoreFolio brings a score library, offline recognition, a composer, instrument tools and music/video playback into one app. It supports English, Vietnamese and Simplified Chinese.
+
+[**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest)
+
+## Choose your version
+
+| Device | Get ScoreFolio | Current version |
+| --- | --- | --- |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/download/v0.4.42/ScoreFolio-Windows-0.4.42.zip) | 0.4.42 |
+| Android | [Android APK](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/download/v0.4.42/ScoreFolio-Android-0.3.41.apk) | 0.3.41 |
+| iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
+| Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
+
+The iPhone version is an installable web app (PWA). It requires no App Store account or weekly signing. The public website and its updates work while the developer's laptop is switched off.
+
+## Install
+
+### iPhone and iPad
+
+1. Open [ScoreFolio](https://doremonbuonrau.github.io/) in Safari.
+2. Open Safari's Share menu and choose **Add to Home Screen**.
+3. Launch ScoreFolio from its Home Screen icon.
+4. Open [offline setup](https://doremonbuonrau.github.io/?setup=offline) and choose **Download for offline use**. Wait until it reports that the app is ready.
+
+The complete offline package is approximately 136 MiB. Download it over a suitable internet connection before practising away from Wi-Fi. Initial installation and future updates need internet access. Recognition runs on the device after the required files have downloaded.
+
+### Windows
+
+1. Download the Windows ZIP from [Releases](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest).
+2. Extract the complete ZIP into a folder.
+3. Open `ScoreFolio.exe` inside the extracted ScoreFolio folder.
+
+Keep the `App` folder and supporting DLL files beside the executable. Microsoft Edge WebView2 Runtime is required. This Windows build is unsigned, so Windows may ask you to review it before running it. The installed application bundles its assets and works without the developer's laptop or web server.
+
+### Android
+
+1. Download the APK from [Releases](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest).
+2. Open it and follow Android's installation prompts. Android may ask you to allow installation from your browser or file manager.
+3. Open ScoreFolio after installation.
+
+Updates use the original Android signing identity so compatible versions can update the existing installation. Keep backups of important work.
+
+## What you can do
+
+### Organize and read scores
+
+- Keep scores in collections, search your library and mark favourites.
+- Import photographs, PDFs, MusicXML and compressed MusicXML (`.mxl`).
+- Switch between Jianpu, Western notation and Both views.
+- Read vertically or continuously, rotate the workspace, and adjust zoom and notation sizes.
+- Follow the playback tracker and see the current note, key, tempo and playback time.
+- Select an instrument part in **Melody** settings for supported multi-part scores and choose which parts are audible.
+
+### Recognize music offline
+
+ScoreFolio includes on-device recognition with special handling for Jianpu octave dots, grace notes, dizi techniques, tempo and meter changes, repeat signs, numbered endings and return directions such as D.S. and segno.
+
+Recognition produces an editable transcription. Check it against the original, particularly for dense ornaments, faint octave dots, overlapping instrument lines and unusual repeat directions. Smaller or blurred source images can leave uncertain notes. Use MusicXML when you already have an accurate digital score.
+
+### Compose and arrange
+
+- Enter notes with a piano keyboard, numbered input or the symbol keyboard.
+- Change key, clef, tempo, meter, note lengths, rests, ties and musical symbols.
+- Use Undo and Redo while editing.
+- Switch between **Notation & keyboard** and **Tracks & piano roll** from the Composer dropdown.
+- Add instrument tracks, draw and edit notes in the piano roll, and control track sound, volume, mute and solo.
+- Capture supported USB or Bluetooth MIDI input into a score.
+
+MIDI connections and permissions depend on the instrument, operating system and browser. Hardware support varies between the native apps and the iPhone web app.
+
+### Listen and practise
+
+- Play the score with count-in beats, a visible countdown, metronome and adjustable tempo.
+- Practise using microphone pitch and timing feedback, with configurable correct/incorrect note colours.
+- Record a take, use **Rest** and **Resume** to continue the same take, then finish, replay or delete it.
+- Use tuning tools, fingering guidance and technique examples, including recorded dizi demonstrations.
+
+Use headphones during microphone practice so the microphone can hear your instrument clearly. Feedback is an estimate and works best with a single clear melodic instrument. Background playback, recording and device connections remain subject to the operating system's restrictions.
+
+### Music and video
+
+Import supported audio and video files, organize them in the media library, change playback speed, and use mini-player or cinema views. Scores can also use backing audio or video. Available codecs depend on the device. Website downloads work when the source permits direct downloading.
+
+## Export and move your work
+
+Supported score exports include **PDF, PNG, JPEG, MusicXML, MIDI and ScoreFolio project backups** (`.reed.json`). Multi-page image exports may be packaged as a ZIP.
+
+- Choose **My scores** to save an exported score copy inside ScoreFolio.
+- For recordings, choose **Music & video** to add audio to the media library.
+- Choose **Save to device** to use the device's save picker, share sheet or browser Downloads.
+- Earlier exports for a score can be recovered from **Export → Previous exports**.
+
+MIDI contains musical note information. Export recordings when you need an audio file.
+
+## Your library and privacy
+
+Scores, originals, recordings, imported media and preferences are stored locally on the device or in browser storage. Normal recognition uses the bundled on-device models and does not upload your score pages to an online AI service. This public repository contains application assets and release downloads, with personal libraries and signing keys excluded.
+
+There is no automatic cross-device library synchronization. Native applications and different website addresses can have separate libraries. Use project backups to move scores, and export/import standalone recordings and media separately.
+
+**Moving from an older laptop-hosted installation?** Your old library stays at its old address. Back it up there and import the backups into this public installation. Clearing browser data or uninstalling an app can remove local work.
+
+See the app's [privacy information](https://doremonbuonrau.github.io/privacy.html) for more detail.
+
+## Update
+
+- **iPhone / browser:** connect to the internet and use **Update ScoreFolio** in Settings. Allow the update to finish before reopening the app.
+- **Windows:** close ScoreFolio, download the latest ZIP and replace the application files. Keep the separately stored app data and your backups.
+- **Android:** install the latest compatible APK over the existing installation.
+
+Check the [latest release](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest) for packages and notes. SHA-256 checksums are included with the release downloads.
+
+## Support and acknowledgements
+
+For a problem report, include the app version, device/OS, steps to reproduce and a screenshot when useful. Remove private information from anything you post publicly. Recognition corrections are easier to verify with a clear source excerpt and a description of the expected notes or playback order.
+
+Bundled components, recognition models and sample recordings retain their respective notices. See [third-party notices](https://doremonbuonrau.github.io/licenses/third-party.txt), [recognition credits](https://doremonbuonrau.github.io/licenses/README.txt) and the notices included with the application.

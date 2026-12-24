@@ -1,0 +1,9 @@
+{
+ "source":"https://huggingface.co/PaddlePaddle/PP-OCRv6_medium_rec_onnx",
+ "revision":"50c7eacafc52fa7bcf4194e8cd08e46f8558504b",
+ "license":"Apache-2.0; see /licenses/Apache-2.0.txt",
+ "dictionary":"../ocr/ppocrv6_dict.txt",
+ "musicalRules":"../ocr/music-rules.json",
+ "usage":"Optional bounded text reading. Principal digit batches and detection retain the validated fast models.",
+ "models":[{"name":"rec.onnx","bytes":76554979,"sha256":"9c09abf0957f7968c7586464b7397b84ad2387a0497a351af40e9acc71b673ba"}]
+}

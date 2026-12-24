@@ -1,0 +1,99 @@
+Pack downloaded from Freesound
+----------------------------------------
+
+"Flute Dizi C all notes + pitched semitones"
+
+This Pack of sounds contains sounds by the following user:
+ - Hypnotriod ( https://freesound.org/people/Hypnotriod/ )
+
+You can find this pack online at: https://freesound.org/people/Hypnotriod/packs/21613/
+
+
+Licenses in this Pack (see below for individual sound licenses)
+---------------------------------------------------------------
+
+Creative Commons 0: http://creativecommons.org/publicdomain/zero/1.0/
+
+
+Sounds in this Pack
+-------------------
+
+  * 384962__hypnotriod__flute-dizi-c_085_c7.wav.wav
+    * url: https://freesound.org/s/384962/
+    * license: Creative Commons 0
+  * 384961__hypnotriod__flute-dizi-c_086_d7.wav.wav
+    * url: https://freesound.org/s/384961/
+    * license: Creative Commons 0
+  * 384960__hypnotriod__flute-dizi-c_081_a6.wav.wav
+    * url: https://freesound.org/s/384960/
+    * license: Creative Commons 0
+  * 384959__hypnotriod__flute-dizi-c_082_a6.wav.wav
+    * url: https://freesound.org/s/384959/
+    * license: Creative Commons 0
+  * 384958__hypnotriod__flute-dizi-c_083_b6.wav.wav
+    * url: https://freesound.org/s/384958/
+    * license: Creative Commons 0
+  * 384957__hypnotriod__flute-dizi-c_084_c7.wav.wav
+    * url: https://freesound.org/s/384957/
+    * license: Creative Commons 0
+  * 384956__hypnotriod__flute-dizi-c_077_f6.wav.wav
+    * url: https://freesound.org/s/384956/
+    * license: Creative Commons 0
+  * 384955__hypnotriod__flute-dizi-c_078_f6.wav.wav
+    * url: https://freesound.org/s/384955/
+    * license: Creative Commons 0
+  * 384954__hypnotriod__flute-dizi-c_079_g6.wav.wav
+    * url: https://freesound.org/s/384954/
+    * license: Creative Commons 0
+  * 384953__hypnotriod__flute-dizi-c_080_g6.wav.wav
+    * url: https://freesound.org/s/384953/
+    * license: Creative Commons 0
+  * 384952__hypnotriod__flute-dizi-c_091_g7.wav.wav
+    * url: https://freesound.org/s/384952/
+    * license: Creative Commons 0
+  * 384951__hypnotriod__flute-dizi-c_088_e7.wav.wav
+    * url: https://freesound.org/s/384951/
+    * license: Creative Commons 0
+  * 384950__hypnotriod__flute-dizi-c_087_d7.wav.wav
+    * url: https://freesound.org/s/384950/
+    * license: Creative Commons 0
+  * 384949__hypnotriod__flute-dizi-c_090_f7.wav.wav
+    * url: https://freesound.org/s/384949/
+    * license: Creative Commons 0
+  * 384948__hypnotriod__flute-dizi-c_089_f7.wav.wav
+    * url: https://freesound.org/s/384948/
+    * license: Creative Commons 0
+  * 384946__hypnotriod__flute-dizi-c_075_d6.wav.wav
+    * url: https://freesound.org/s/384946/
+    * license: Creative Commons 0
+  * 384945__hypnotriod__flute-dizi-c_076_e6.wav.wav
+    * url: https://freesound.org/s/384945/
+    * license: Creative Commons 0
+  * 384944__hypnotriod__flute-dizi-c_071_b5.wav.wav
+    * url: https://freesound.org/s/384944/
+    * license: Creative Commons 0
+  * 384943__hypnotriod__flute-dizi-c_072_c6.wav.wav
+    * url: https://freesound.org/s/384943/
+    * license: Creative Commons 0
+  * 384942__hypnotriod__flute-dizi-c_073_c6.wav.wav
+    * url: https://freesound.org/s/384942/
+    * license: Creative Commons 0
+  * 384941__hypnotriod__flute-dizi-c_074_d6.wav.wav
+    * url: https://freesound.org/s/384941/
+    * license: Creative Commons 0
+  * 384940__hypnotriod__flute-dizi-c_067_g5.wav.wav
+    * url: https://freesound.org/s/384940/
+    * license: Creative Commons 0
+  * 384939__hypnotriod__flute-dizi-c_068_g5.wav.wav
+    * url: https://freesound.org/s/384939/
+    * license: Creative Commons 0
+  * 384938__hypnotriod__flute-dizi-c_069_a5.wav.wav
+    * url: https://freesound.org/s/384938/
+    * license: Creative Commons 0
+  * 384937__hypnotriod__flute-dizi-c_070_a5.wav.wav
+    * url: https://freesound.org/s/384937/
+    * license: Creative Commons 0
+
+
+
+ScoreFolio preparation: 1.4-second mono PCM16 excerpts, short entry fade, level normalization and phase-matched crossfaded sustain loops. Measured fundamentals calibrate playback; the numeric MIDI identifiers are correct, while the pack's textual octave labels are one octave high. See scripts/prepare-dizi-samples.mts.

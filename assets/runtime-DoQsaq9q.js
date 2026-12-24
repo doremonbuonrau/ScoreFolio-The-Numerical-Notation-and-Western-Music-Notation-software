@@ -1,0 +1,1 @@
+let e=null;function t(t){e=t}function n(){if(!e)throw Error(`OMR 运行时未装配：浏览器侧应 import omr/index，Node 侧应先 setOmrRuntime()`);return e}export{n as omrRuntime,t as setOmrRuntime};
