@@ -10,12 +10,16 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.43/ScoreFolio-Windows-0.4.43.zip) | 0.4.43 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.43/ScoreFolio-Android-0.3.42.apk) | 0.3.42 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.44/ScoreFolio-Windows-0.4.44.zip) | 0.4.44 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.44/ScoreFolio-Android-0.3.43.apk) | 0.3.43 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
 The iPhone version is an installable web app (PWA). It requires no App Store account or weekly signing. The public website and its updates work while the developer's laptop is switched off.
+
+## Check for updates
+
+Open **Settings → Update ScoreFolio** to check the latest public GitHub release. Download the Windows ZIP or Android APK from that panel. In the iPhone/browser app, choose **Update web app** to refresh at the same address and keep your local library. GitHub checking requires an internet connection; if it is unavailable, **View release** opens the public downloads page.
 
 ## Install
 
@@ -62,7 +66,7 @@ Choose Jianpu, Western or Both views in the top toolbar. Adjust the reading layo
 
 ### 3. Enter and edit notes
 
-Choose **Notation & keyboard** in the Composer dropdown. Use the single labeled note-length row (Breve through 128th notes), enter pitches on the keyboard, and use **Song settings** for the key, tempo, meter and clef.
+Choose **Notation & keyboard** in the Composer dropdown. Use the single labeled note-length row (Breve through 128th notes), enter pitches on the keyboard, and use **Song settings** for the key, tempo, meter and clef. The labeled **Octave** selector sits beside Song settings. Ornamented rows grow to keep Jianpu notes readable.
 
 ![Composer with piano input and musical symbols](screenshots/composer.png)
 
