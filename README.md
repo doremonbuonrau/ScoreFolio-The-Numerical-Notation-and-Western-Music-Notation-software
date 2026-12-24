@@ -23,6 +23,10 @@ Your files supports selecting several files, deleting the selection and swiping 
 
 If your Home Screen app still opens a 192.168.x.x address, it is the old laptop-hosted installation. Open https://doremonbuonrau.github.io/ in Safari and add that public site to your Home Screen. Export important scores and recordings from the old installation first, then import them into the public installation. The libraries belong to separate addresses. The latest update dialog also offers the public update route from local addresses. GitHub release checks need internet access, but the public app does not need your laptop.
 
+## Readable rhythm labels
+
+Duration buttons reserve separate space for the music symbol and its label, preventing clipped note-length names. Modifier labels such as Flat, Natural and Sharp keep visible padding above the bottom border. The compact landscape number keyboard keeps its complete controls and arrows in view.
+
 ## Composer heading and device updates
 
 The update dialog offers downloads for your device. iPhone shows its web update without Windows or Android installers. Your files places Select and Filter below Search. Keyboard mode keeps the octave selector beside Song settings. Generated Jianpu groups key and meter together with tempo below and author on the right. In Composer, tap the score title to rename it, then press Enter or leave the field. Save the composition to retain the title. The author field is saved with the project.
@@ -33,7 +37,7 @@ Windows 0.4.46 and Android 0.3.45 share the updated iPhone/browser app. Composer
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passed 260 unit tests, 42 portrait checks and 12 landscape checks across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passed 260 unit tests and portrait/landscape checks, including duration-label geometry in all three languages across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 
