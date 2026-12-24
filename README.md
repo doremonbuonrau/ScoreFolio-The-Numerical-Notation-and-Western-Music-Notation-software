@@ -10,8 +10,8 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.45/ScoreFolio-Windows-0.4.45.zip) | 0.4.45 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.45/ScoreFolio-Android-0.3.44.apk) | 0.3.44 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.46/ScoreFolio-Windows-0.4.46.zip) | 0.4.46 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.46/ScoreFolio-Android-0.3.45.apk) | 0.3.45 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -23,13 +23,17 @@ Your files supports selecting several files, deleting the selection and swiping 
 
 If your Home Screen app still opens a 192.168.x.x address, it is the old laptop-hosted installation. Open https://doremonbuonrau.github.io/ in Safari and add that public site to your Home Screen. Export important scores and recordings from the old installation first, then import them into the public installation. The libraries belong to separate addresses. The latest update dialog also offers the public update route from local addresses. GitHub release checks need internet access, but the public app does not need your laptop.
 
+## Composer heading and device updates
+
+The update dialog offers downloads for your device. iPhone shows its web update without Windows or Android installers. Your files places Select and Filter below Search. Keyboard mode keeps the octave selector beside Song settings. Generated Jianpu groups key and meter together with tempo below and author on the right. In Composer, tap the score title to rename it, then press Enter or leave the field. Save the composition to retain the title. The author field is saved with the project.
+
 ## Latest improvements
 
-Windows 0.4.45 and Android 0.3.44 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.46 and Android 0.3.45 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passed 260 unit tests and 39 final checks across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passed 260 unit tests, 42 portrait checks and 12 landscape checks across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 

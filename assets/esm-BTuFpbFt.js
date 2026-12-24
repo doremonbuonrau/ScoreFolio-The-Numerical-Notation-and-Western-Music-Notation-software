@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-BEhoVHPG.js","assets/index-CN11o0Yd.js","assets/index-DRLEUn6f.css"])))=>i.map(i=>d[i]);
+import{C as e,D as t}from"./index-CN11o0Yd.js";var n=t(`Preferences`,{web:()=>e(()=>import(`./web-BEhoVHPG.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1,2]))});export{n as Preferences};
