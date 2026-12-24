@@ -44,6 +44,34 @@ Keep the `App` folder and supporting DLL files beside the executable. Microsoft 
 
 Updates use the original Android signing identity so compatible versions can update the existing installation. Keep backups of important work.
 
+## A quick visual tour
+
+These screenshots use demo content from the public web app. Layouts adapt to your screen size.
+
+### 1. Start in My scores
+
+Use **Import score** to add a document or **New score** to compose. Each saved score offers **Combined**, **Practice** and **Compose**. **Backups** helps move scores between devices.
+
+![My scores library with import, search and practice controls](screenshots/library.png)
+
+### 2. Read and follow the score
+
+Choose Jianpu, Western or Both views in the top toolbar. Adjust the reading layout and zoom, then use the playback controls below the score.
+
+![Score viewer with notation and playback controls](screenshots/score-viewer.png)
+
+### 3. Enter and edit notes
+
+Choose **Notation & keyboard** in the Composer dropdown. Select a note length, enter pitches on the keyboard, and use **Song settings** for the key, tempo, meter and clef.
+
+![Composer with piano input and musical symbols](screenshots/composer.png)
+
+### 4. Arrange tracks in the piano roll
+
+Choose **Tracks & piano roll** from the same dropdown. Use **Add instrument track**, select the drawing length and octave range, then tap the grid to add notes. Drag notes to move them and drag their right edge to resize them.
+
+![Piano roll with track selection and compact drawing tools](screenshots/piano-roll.png)
+
 ## What you can do
 
 ### Organize and read scores
