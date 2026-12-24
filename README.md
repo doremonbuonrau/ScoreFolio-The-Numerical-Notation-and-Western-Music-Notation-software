@@ -1,17 +1,17 @@
-# ScoreFolio
+# ScoreFolio - The Numerical Notation and Western Music Notation software
 
 **Read, recognize, compose and practise music with Jianpu and Western notation.**
 
 ScoreFolio brings a score library, offline recognition, a composer, instrument tools and music/video playback into one app. It supports English, Vietnamese and Simplified Chinese.
 
-[**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest)
+[**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
 ## Choose your version
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/download/v0.4.42/ScoreFolio-Windows-0.4.42.zip) | 0.4.42 |
-| Android | [Android APK](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/download/v0.4.42/ScoreFolio-Android-0.3.41.apk) | 0.3.41 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.43/ScoreFolio-Windows-0.4.43.zip) | 0.4.43 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.43/ScoreFolio-Android-0.3.42.apk) | 0.3.42 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -30,7 +30,7 @@ The complete offline package is approximately 136 MiB. Download it over a suitab
 
 ### Windows
 
-1. Download the Windows ZIP from [Releases](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest).
+1. Download the Windows ZIP from [Releases](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest).
 2. Extract the complete ZIP into a folder.
 3. Open `ScoreFolio.exe` inside the extracted ScoreFolio folder.
 
@@ -38,7 +38,7 @@ Keep the `App` folder and supporting DLL files beside the executable. Microsoft 
 
 ### Android
 
-1. Download the APK from [Releases](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest).
+1. Download the APK from [Releases](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest).
 2. Open it and follow Android's installation prompts. Android may ask you to allow installation from your browser or file manager.
 3. Open ScoreFolio after installation.
 
@@ -62,7 +62,7 @@ Choose Jianpu, Western or Both views in the top toolbar. Adjust the reading layo
 
 ### 3. Enter and edit notes
 
-Choose **Notation & keyboard** in the Composer dropdown. Select a note length, enter pitches on the keyboard, and use **Song settings** for the key, tempo, meter and clef.
+Choose **Notation & keyboard** in the Composer dropdown. Use the single labeled note-length row (Breve through 128th notes), enter pitches on the keyboard, and use **Song settings** for the key, tempo, meter and clef.
 
 ![Composer with piano input and musical symbols](screenshots/composer.png)
 
@@ -140,7 +140,7 @@ See the app's [privacy information](https://doremonbuonrau.github.io/privacy.htm
 - **Windows:** close ScoreFolio, download the latest ZIP and replace the application files. Keep the separately stored app data and your backups.
 - **Android:** install the latest compatible APK over the existing installation.
 
-Check the [latest release](https://github.com/doremonbuonrau/doremonbuonrau.github.io/releases/latest) for packages and notes. SHA-256 checksums are included with the release downloads.
+Check the [latest release](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest) for packages and notes. SHA-256 checksums are included with the release downloads.
 
 ## Support and acknowledgements
 
