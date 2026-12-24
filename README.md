@@ -151,3 +151,29 @@ Check the [latest release](https://github.com/doremonbuonrau/ScoreFolio-The-Nume
 For a problem report, include the app version, device/OS, steps to reproduce and a screenshot when useful. Remove private information from anything you post publicly. Recognition corrections are easier to verify with a clear source excerpt and a description of the expected notes or playback order.
 
 Bundled components, recognition models and sample recordings retain their respective notices. See [third-party notices](https://doremonbuonrau.github.io/licenses/third-party.txt), [recognition credits](https://doremonbuonrau.github.io/licenses/README.txt) and the notices included with the application.
+
+## More views
+
+### Continuous reading
+Follow a single flowing line while the current key and meter remain visible.
+
+![Continuous score view](screenshots/continuous.png)
+
+### Practice mode
+Select Practice to use guided playing and recording controls.
+
+![Practice mode](screenshots/practice.png)
+
+### Jianpu notation
+Read the original numbered-notation format, including octave dots and rhythm marks. This demo illustrates the Jianpu view, not a scanned source photograph.
+
+![Jianpu numbered notation](screenshots/jianpu.png)
+
+### Tuning options
+Choose your instrument and explore tuning and fingering tools.
+
+![Tuning and instrument options](screenshots/tuning.png)
+
+## License and commercial permission
+
+ScoreFolio original material is offered under the [ScoreFolio Personal Noncommercial License](LICENSE). Personal noncommercial use and free sharing of unmodified official copies are permitted. **Every commercial use requires the author’s prior written authorization. Contacting the author alone is not permission.** There are no implied commercial exceptions for trials, education, charities, incidental use or cost recovery. Contact [the author](https://github.com/doremonbuonrau) before any commercial use. Third-party components retain their own licenses and notices; mandatory legal rights and prior grants remain unaffected. This is not an open-source license.
