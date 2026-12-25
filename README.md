@@ -6,7 +6,9 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 [**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
-## Release 0.4.51
+## Release 0.4.52
+
+The D.S. return confirmation now shows the original score directly in the review panel. Switch pages, zoom in, and tap a highlighted bar or choose its number before confirming. Use **Show D.S. location** and **Show selected return** to compare both positions. Digital scores without an attached page show a selectable transcription preview. The choice is saved without rescanning; closing and reopening an unfinished import keeps the original available. The confirm button stays visible while the page scrolls.
 
 Choose **Settings → Update ScoreFolio → Update now**. Progress stays in the same panel, then the app reopens automatically on the same screen. Saved scores remain on the device. Unchanged offline files are reused and verified before the new version activates. Failed or cancelled preparation keeps the current app available for retry. No developer laptop or additional offline setup page is needed. Older update links also finish automatically.
 
@@ -33,7 +35,7 @@ Confirmation applies to the instrument part currently shown. Unsaved edits are s
 
 This release preserves tempo, trill, grace-note and repeat instructions during piano-roll edits. It corrects backup recovery after time-signature changes, failed-save reporting, MusicXML tempo markup, MIDI time-signature changes and export selection. Library file browsing and deletion read less data, backup encoding uses bounded batches, and piano-roll redraws reuse unchanged calculations.
 
-When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.51. Android package 0.3.50 (code 53) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
+When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.52. Android package 0.3.51 (code 54) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
 
 The existing personal noncommercial license and third-party notices accompany all packages. Windows remains unsigned. Physical-device audio and MIDI checks remain necessary for each intended device.
 
@@ -41,8 +43,8 @@ The existing personal noncommercial license and third-party notices accompany al
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.51/ScoreFolio-Windows-0.4.51.zip) | 0.4.51 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.51/ScoreFolio-Android-0.3.50.apk) | 0.3.50 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.52/ScoreFolio-Windows-0.4.52.zip) | 0.4.52 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.52/ScoreFolio-Android-0.3.51.apk) | 0.3.51 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -64,11 +66,11 @@ The update dialog offers downloads for your device. iPhone shows its web update 
 
 ## Latest improvements
 
-Windows 0.4.51 and Android 0.3.50 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.52 and Android 0.3.51 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 276 unit tests and cross-platform update fallback, confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Recognition resources remain byte-identical. Production OCR references completed in approximately 4, 18 and 24 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 279 unit tests and cross-platform update fallback, confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Recognition resources remain byte-identical. Production OCR references completed in approximately 3, 17 and 18 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 
