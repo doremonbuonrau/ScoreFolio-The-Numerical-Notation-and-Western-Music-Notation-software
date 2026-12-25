@@ -6,11 +6,17 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 [**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
-## Release 0.4.47
+## Release 0.4.48
+
+This update adds source-backed recognition checks for a small grace 4 and a principal 7 with a stray top pixel. Ambiguous readings stay flagged. Existing octave-dot ownership, repeats, grace timing and tempo rules remain in place. The gallery screenshots now show the current layout. Browse [downloads](downloads/), [screenshots](screenshots/) or the [documentation](docs/).
+
+The recent integrity repairs remain included.
+
+## Storage and export reliability
 
 This release preserves tempo, trill, grace-note and repeat instructions during piano-roll edits. It corrects backup recovery after time-signature changes, failed-save reporting, MusicXML tempo markup, MIDI time-signature changes and export selection. Library file browsing and deletion read less data, backup encoding uses bounded batches, and piano-roll redraws reuse unchanged calculations.
 
-When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.47. Android package 0.3.46 (code 49) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
+When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.48. Android package 0.3.47 (code 49) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
 
 The existing personal noncommercial license and third-party notices accompany all packages. Windows remains unsigned. Physical-device audio and MIDI checks remain necessary for each intended device.
 
@@ -18,8 +24,8 @@ The existing personal noncommercial license and third-party notices accompany al
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.47/ScoreFolio-Windows-0.4.47.zip) | 0.4.47 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.47/ScoreFolio-Android-0.3.46.apk) | 0.3.46 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.48/ScoreFolio-Windows-0.4.48.zip) | 0.4.48 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.48/ScoreFolio-Android-0.3.47.apk) | 0.3.47 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -41,11 +47,11 @@ The update dialog offers downloads for your device. iPhone shows its web update 
 
 ## Latest improvements
 
-Windows 0.4.47 and Android 0.3.46 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.48 and Android 0.3.47 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passed 260 unit tests and portrait/landscape checks, including duration-label geometry in all three languages across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. The previous release passed 263 unit tests and portrait/landscape checks, including duration-label geometry in all three languages across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 
