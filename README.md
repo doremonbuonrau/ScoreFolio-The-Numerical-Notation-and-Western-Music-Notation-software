@@ -6,17 +6,26 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 [**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
-## Release 0.4.48
+## Release 0.4.49
 
-This update adds source-backed recognition checks for a small grace 4 and a principal 7 with a stray top pixel. Ambiguous readings stay flagged. Existing octave-dot ownership, repeats, grace timing and tempo rules remain in place. The gallery screenshots now show the current layout. Browse [downloads](downloads/), [screenshots](screenshots/) or the [documentation](docs/).
+Imported scores now have **Confirm transcription is correct** in **Correct the score**. An unchanged transcription is recorded as **Correct as imported**. Saved edits retain before-and-after correction history, and later edits require a new confirmation. Source copies and confirmations travel with project backups. An optional verified-example ZIP includes the checked transcription, corrections and original source for future training. Nothing is uploaded or trained automatically. Existing recognition rules and models remain unchanged.
 
-The recent integrity repairs remain included.
+Browse [downloads](downloads/), [screenshots](screenshots/) or the [documentation](docs/).
+
+## Confirm a transcription
+
+1. Import a score and check its transcription against the original.
+2. Open **Correct the score** in the original-image tools or score settings.
+3. Choose **Confirm transcription is correct**. Unchanged imports show **Correct as imported**; saved corrections show **Corrected and confirmed**.
+4. Use **Export verified example**, then **Save example to device** to keep a training example. Regular project backups include confirmation and correction history too.
+
+Confirmation applies to the instrument part currently shown. Unsaved edits are saved when confirming. Existing imports whose original OCR baseline was not recorded show **Transcription confirmed**. Their earlier edit history cannot be reconstructed. A source copy stays with each example even if the visible original is removed; deleting the score removes its local examples. Keep backups before clearing application data.
 
 ## Storage and export reliability
 
 This release preserves tempo, trill, grace-note and repeat instructions during piano-roll edits. It corrects backup recovery after time-signature changes, failed-save reporting, MusicXML tempo markup, MIDI time-signature changes and export selection. Library file browsing and deletion read less data, backup encoding uses bounded batches, and piano-roll redraws reuse unchanged calculations.
 
-When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.48. Android package 0.3.47 (code 49) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
+When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.49. Android package 0.3.48 (code 51) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
 
 The existing personal noncommercial license and third-party notices accompany all packages. Windows remains unsigned. Physical-device audio and MIDI checks remain necessary for each intended device.
 
@@ -24,8 +33,8 @@ The existing personal noncommercial license and third-party notices accompany al
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.48/ScoreFolio-Windows-0.4.48.zip) | 0.4.48 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.48/ScoreFolio-Android-0.3.47.apk) | 0.3.47 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.49/ScoreFolio-Windows-0.4.49.zip) | 0.4.49 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.49/ScoreFolio-Android-0.3.48.apk) | 0.3.48 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -33,7 +42,7 @@ The iPhone version is an installable web app (PWA). It requires no App Store acc
 
 ## Your files and older iPhone installations
 
-Your files supports selecting several files, deleting the selection and swiping a row to reveal Delete. Deleting an original removes linked page images while retaining recognized notes. Deleted files cannot be recovered here.
+Your files supports selecting several files, deleting the selection and swiping a row to reveal Delete. Deleting an original removes linked page images while retaining recognized notes. Local transcription examples retain a source copy until the score is deleted. Deleted files cannot be recovered here.
 
 If your Home Screen app still opens a 192.168.x.x address, it is the old laptop-hosted installation. Open https://doremonbuonrau.github.io/ in Safari and add that public site to your Home Screen. Export important scores and recordings from the old installation first, then import them into the public installation. The libraries belong to separate addresses. The latest update dialog also offers the public update route from local addresses. GitHub release checks need internet access, but the public app does not need your laptop.
 
@@ -47,11 +56,11 @@ The update dialog offers downloads for your device. iPhone shows its web update 
 
 ## Latest improvements
 
-Windows 0.4.48 and Android 0.3.47 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.49 and Android 0.3.48 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. The previous release passed 263 unit tests and portrait/landscape checks, including duration-label geometry in all three languages across iPhone, Android and PC browser profiles. Storage recovery passed 12 repeated checks. Production OCR references completed in approximately 5, 25 and 34 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 269 unit tests and confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Production OCR references remain unchanged and completed in approximately 4, 20 and 26 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 
