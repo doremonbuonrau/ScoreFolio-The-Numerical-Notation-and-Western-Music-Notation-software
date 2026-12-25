@@ -6,7 +6,11 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 [**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
-## Release 0.4.50
+## Release 0.4.51
+
+Choose **Settings → Update ScoreFolio → Update now**. Progress stays in the same panel, then the app reopens automatically on the same screen. Saved scores remain on the device. Unchanged offline files are reused and verified before the new version activates. Failed or cancelled preparation keeps the current app available for retry. No developer laptop or additional offline setup page is needed. Older update links also finish automatically.
+
+## Reliable public release checks
 
 Update checking now uses a published release feed on ScoreFolio’s HTTPS website, then an independent raw-file mirror and the GitHub API as fallbacks. Each request has a timeout. The feed lists only verified public releases and keeps installer links restricted to this repository. Web updating remains available if all release checks fail. No GitHub account or laptop is needed. Existing score confirmation, saved correction history and offline recognition remain included.
 
@@ -29,7 +33,7 @@ Confirmation applies to the instrument part currently shown. Unsaved edits are s
 
 This release preserves tempo, trill, grace-note and repeat instructions during piano-roll edits. It corrects backup recovery after time-signature changes, failed-save reporting, MusicXML tempo markup, MIDI time-signature changes and export selection. Library file browsing and deletion read less data, backup encoding uses bounded batches, and piano-roll redraws reuse unchanged calculations.
 
-When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.50. Android package 0.3.49 (code 52) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
+When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.51. Android package 0.3.50 (code 53) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
 
 The existing personal noncommercial license and third-party notices accompany all packages. Windows remains unsigned. Physical-device audio and MIDI checks remain necessary for each intended device.
 
@@ -37,8 +41,8 @@ The existing personal noncommercial license and third-party notices accompany al
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.50/ScoreFolio-Windows-0.4.50.zip) | 0.4.50 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.50/ScoreFolio-Android-0.3.49.apk) | 0.3.49 |
+| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.51/ScoreFolio-Windows-0.4.51.zip) | 0.4.51 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.51/ScoreFolio-Android-0.3.50.apk) | 0.3.50 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -60,15 +64,15 @@ The update dialog offers downloads for your device. iPhone shows its web update 
 
 ## Latest improvements
 
-Windows 0.4.50 and Android 0.3.49 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.51 and Android 0.3.50 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 275 unit tests and cross-platform update fallback, confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Recognition resources remain byte-identical. The previous release’s production OCR references completed in approximately 4, 20 and 26 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 276 unit tests and cross-platform update fallback, confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Recognition resources remain byte-identical. Production OCR references completed in approximately 4, 18 and 24 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 
-Open **Settings → Update ScoreFolio** to check the latest public release through the website feed. The raw-file mirror and GitHub API are fallbacks. Download the Windows ZIP or Android APK from that panel. In the iPhone/browser app, choose **Update web app** to refresh at the same address and keep your local library. GitHub checking requires an internet connection; if it is unavailable, **View release** opens the public downloads page.
+Open **Settings → Update ScoreFolio** to check the latest public release through the website feed. The raw-file mirror and GitHub API are fallbacks. Download the Windows ZIP or Android APK from that panel. In the iPhone/browser app, choose **Update now** to prepare and apply the update in that panel, then reopen automatically at the same address with your local library. GitHub checking requires an internet connection; if it is unavailable, **View release** opens the public downloads page.
 
 ## Install
 
