@@ -4,7 +4,7 @@ Start at the public [latest release](https://github.com/doremonbuonrau/ScoreFoli
 
 | Your device | What to choose |
 | --- | --- |
-| Windows 10/11, Intel or AMD 64-bit | Under **Assets**, download **ScoreFolio-Windows-…zip** |
+| Windows 10/11, Intel or AMD 64-bit | Under **Assets**, download **ScoreFolio-Windows-…-Setup.exe** |
 | Android 8 or newer | Under **Assets**, download **ScoreFolio-Android-…apk** |
 | iPhone or iPad | Open [ScoreFolio](https://doremonbuonrau.github.io/) in Safari |
 | Mac, Linux, Windows ARM, or a computer where native installation is unavailable | Open the [browser app](https://doremonbuonrau.github.io/) |
@@ -13,17 +13,18 @@ Use the named release asset. GitHub's **Code → Download ZIP** and **Source cod
 
 ## Windows
 
-1. Download **ScoreFolio-Windows-…zip** from **Assets** on the release page. Choose a location where your Windows account can save files.
-2. Right-click the downloaded ZIP → **Extract All**. Open the extracted **ScoreFolio** folder.
-3. Double-click **ScoreFolio.exe**. Run the extracted copy, not the preview inside the ZIP. Keep **App**, the DLL files, **ScoreFolio.exe.config** and the notices beside it.
-4. If Windows reports that a runtime is missing, install the required runtime from Microsoft, then reopen ScoreFolio:
-   - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/): choose the **Evergreen Runtime**, matching your device. Having the Edge browser installed does not replace checking for this runtime.
-   - [.NET Framework 4.8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48), or a compatible newer 4.x runtime. Use the **Runtime**, not the Developer Pack. Recent Windows versions may already include it.
-5. You should see **My scores**. Choose **Import score** to add a photo, PDF or supported score file, or open **Compose** to create a piece. After importing, check the transcription and press Play. Microphone access is needed only when using recording or note checking.
+1. Under **Assets** on the latest release page, download **ScoreFolio-Windows-…-Setup.exe**.
+2. Open the setup file, review the license and choose **Install**. The default folder is `%LOCALAPPDATA%\Programs\ScoreFolio`; setup installs for your Windows account.
+3. Setup checks for **.NET Framework 4.8** (or a compatible newer 4.x version) and **Microsoft Edge WebView2**. Already-installed runtimes are skipped. If one is missing, Microsoft's signed bootstrap installer downloads and installs it. Keep internet access available, and approve the Microsoft .NET administrator prompt if Windows asks. If a restart is required, restart Windows and run the same ScoreFolio setup again.
+4. Choose **Open ScoreFolio** on the finish screen, or open it from the Start menu. A desktop shortcut is optional. You should see **My scores**. Choose **Import score** to add a photo/PDF/score file, or **Compose** to make a piece. Check an imported transcription before relying on its playback.
 
-The Windows package includes its app, sounds and recognition files. Normal use does not need the author's laptop, a local web server, Node.js, Python or developer SDKs. The Windows download is unsigned and may show an unknown-publisher warning. If your device's policy prevents running unsigned applications, use the public browser app.
+The Windows download is unsigned and may show an unknown-publisher warning. If your device's policy prevents installing it or you cannot approve a required runtime, use the public browser app. Setup itself uses a native installer, so it can check .NET before ScoreFolio starts. It is built with [Inno Setup](https://jrsoftware.org/inno-setup); Microsoft prerequisites retain their own signatures and terms.
 
-Your scores are stored separately in `%LOCALAPPDATA%\ScoreFolio\WindowsData`. Copying the program folder to a different computer does not copy your library. Use ScoreFolio **Backups** and media exports to transfer your work. For updates, close ScoreFolio, extract the newer Windows package and open its executable; retain your backups and avoid deleting the separate data folder.
+The app, sounds and recognition files are bundled. After prerequisites are installed, normal use needs no developer laptop or app server. Your scores are stored separately in `%LOCALAPPDATA%\ScoreFolio\WindowsData`. Updating or uninstalling the program keeps that library and shared Microsoft runtimes. Export backups before moving computers; copying the program folder does not copy your library. To update, close ScoreFolio and run the newer official setup.
+
+### Portable Windows ZIP
+
+The **ScoreFolio-Windows-…zip** asset remains available. Right-click it → **Extract All**, then open **ScoreFolio.exe** inside the extracted ScoreFolio folder. Keep App, the DLL files and ScoreFolio.exe.config beside it. If a runtime is missing, install it manually from [Microsoft WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) or [.NET Framework4.8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48), then reopen ScoreFolio. Choose the Runtime on Microsoft's page.
 
 ## Android
 
@@ -52,9 +53,9 @@ Open [ScoreFolio](https://doremonbuonrau.github.io/) in a current browser. Use [
 
 | What you see | What to check |
 | --- | --- |
-| No ScoreFolio.exe | Download the Windows release asset and extract it; repository/source-code ZIPs do not contain the Windows app |
-| Missing App folder or DLL | Extract the complete Windows ZIP again and keep the files together |
-| WebView2 or .NET error | Install the Microsoft runtimes linked above, then reopen |
+| No ScoreFolio.exe | Use the setup installer, or extract the complete portable Windows asset; repository/source-code ZIPs are not the application |
+| Missing App folder or DLL | Run setup again, or extract the complete portable ZIP and keep its files together |
+| WebView2 or .NET error | Run the setup installer to install missing requirements, or use the Microsoft runtime links above |
 | Unsupported Windows architecture | This native package is x64; use the browser app on other architectures |
 | Android installation blocked | Check the permission for the app that opened the APK and your device's managed-device policy; use the web app if native installation is unavailable |
 | iPhone asks for the author's laptop | Install the public HTTPS address above, then transfer wanted backups from the old installation |

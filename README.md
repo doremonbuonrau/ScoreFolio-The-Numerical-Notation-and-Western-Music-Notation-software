@@ -8,9 +8,11 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 ## First time installing?
 
-Read the [step-by-step download and setup guide](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/blob/gh-pages/downloads/QUICK-START.md). Windows users should choose the **ScoreFolio-Windows-…zip** release asset, extract it completely and open **ScoreFolio.exe**. The guide includes Microsoft runtime links and troubleshooting. iPhone/iPad users install the public website from Safari.
+Read the [step-by-step download and setup guide](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/blob/gh-pages/downloads/QUICK-START.md). Windows users can download **ScoreFolio-Windows-…-Setup.exe** and follow the installer. It checks for WebView2 and .NET Framework and installs only missing runtimes using Microsoft installers. The portable ZIP remains available. iPhone/iPad users install the public website from Safari.
 
-## Release 0.4.52
+## Release 0.4.53
+
+The recommended Windows setup installer checks for .NET Framework 4.8 or a compatible newer version and Microsoft Edge WebView2. Existing runtimes are reused. Microsoft-signed bootstrap installers handle missing runtimes; internet access is needed in that case, and Windows may ask for administrator permission for .NET. If a restart is required, restart Windows and run setup again. ScoreFolio installs for your account, adds a Start menu entry and offers an optional desktop shortcut. Updates and uninstall retain your separate score library and shared Microsoft runtimes. Windows update checking now offers the installer, while older app versions can still download the portable ZIP.
 
 The D.S. return confirmation now shows the original score directly in the review panel. Switch pages, zoom in, and tap a highlighted bar or choose its number before confirming. Use **Show D.S. location** and **Show selected return** to compare both positions. Digital scores without an attached page show a selectable transcription preview. The choice is saved without rescanning; closing and reopening an unfinished import keeps the original available. The confirm button stays visible while the page scrolls.
 
@@ -39,7 +41,7 @@ Confirmation applies to the instrument part currently shown. Unsaved edits are s
 
 This release preserves tempo, trill, grace-note and repeat instructions during piano-roll edits. It corrects backup recovery after time-signature changes, failed-save reporting, MusicXML tempo markup, MIDI time-signature changes and export selection. Library file browsing and deletion read less data, backup encoding uses bounded batches, and piano-roll redraws reuse unchanged calculations.
 
-When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.52. Android package 0.3.51 (code 54) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
+When a shorter time signature would leave an instrument track beyond the melody, silent measures retain that track ending. Existing affected backups can also be restored. Windows and iPhone/browser are version 0.4.53. Android package 0.3.52 (code 55) contains the same app. Use Settings → Update ScoreFolio on the public iPhone app.
 
 The existing personal noncommercial license and third-party notices accompany all packages. Windows remains unsigned. Physical-device audio and MIDI checks remain necessary for each intended device.
 
@@ -47,8 +49,9 @@ The existing personal noncommercial license and third-party notices accompany al
 
 | Device | Get ScoreFolio | Current version |
 | --- | --- | --- |
-| Windows PC | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.52/ScoreFolio-Windows-0.4.52.zip) | 0.4.52 |
-| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.52/ScoreFolio-Android-0.3.51.apk) | 0.3.51 |
+| Windows PC, recommended | [Windows setup installer](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.53/ScoreFolio-Windows-0.4.53-Setup.exe) | 0.4.53 |
+| Windows PC, portable ZIP | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.53/ScoreFolio-Windows-0.4.53.zip) | 0.4.53 |
+| Android | [Android APK](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.53/ScoreFolio-Android-0.3.52.apk) | 0.3.52 |
 | iPhone / iPad | [Install the web app using Safari](https://doremonbuonrau.github.io/) | Latest published web build |
 | Browser | [Open the web app](https://doremonbuonrau.github.io/) | Latest published web build |
 
@@ -70,11 +73,11 @@ The update dialog offers downloads for your device. iPhone shows its web update 
 
 ## Latest improvements
 
-Windows 0.4.52 and Android 0.3.51 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
+Windows 0.4.53 and Android 0.3.52 share the updated iPhone/browser app. Composer and playback preserve 30–300 BPM, including saved preferences and synchronized-video backups. Fresh playback retains the count-in, while selecting a note or resuming continues immediately. Restored instrument parts keep their page references and recognition review versions.
 
 Offline verification now checks actual bytes and repairs corrupted resources. Up to three missing resources download together. Time signature changes update the fixed heading without rebuilding the complete score, and backup attachment encoding uses fewer simultaneous copies. All packages include the personal noncommercial LICENSE. Commercial use requires the author's prior written authorization.
 
-Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 279 unit tests and cross-platform update fallback, confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Recognition resources remain byte-identical. Production OCR references completed in approximately 3, 17 and 18 seconds on the development laptop. Physical phones, microphones and MIDI instruments were not retested.
+Recognition models and music rules are unchanged. Tiny or unclear source notation may still need manual review. This release passes 285 unit tests and cross-platform update fallback, confirmation, correction-history, backup and storage-recovery checks in iPhone, Android and PC browser profiles. Recognition resources remain byte-identical. Production OCR reference checks pass; recognition time depends on the device and workload. Physical phones, microphones and MIDI instruments were not retested.
 
 ## Check for updates
 
@@ -93,11 +96,13 @@ The complete offline package is approximately 136 MiB. Download it over a suitab
 
 ### Windows
 
-1. Download the Windows ZIP from [Releases](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest).
-2. Extract the complete ZIP into a folder.
-3. Open `ScoreFolio.exe` inside the extracted ScoreFolio folder.
+1. Download **ScoreFolio-Windows-…-Setup.exe** from the latest [Release Assets](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest).
+2. Run setup, review the license, then choose **Install**. It checks the required runtimes and installs only what is missing. Complete any Microsoft permission/restart request.
+3. Open ScoreFolio from the finish screen or Start menu. By default, program files go in your account's `%LOCALAPPDATA%\Programs\ScoreFolio` folder.
 
-Keep the `App` folder and supporting DLL files beside the executable. Microsoft Edge WebView2 Runtime is required. This Windows build is unsigned, so Windows may ask you to review it before running it. The installed application bundles its assets and works without the developer's laptop or web server.
+The installer is for Windows10/11 x64 and is unsigned. It bundles the app and recognition assets. Internet is needed if a Microsoft runtime must be installed, and for future update checks. Your work stays separately in `%LOCALAPPDATA%\ScoreFolio\WindowsData`; uninstalling the program keeps that library.
+
+The **Windows ZIP** is the portable alternative. Extract all files, then open `ScoreFolio.exe`. Keep its App folder and DLLs together; install missing runtimes manually if using the ZIP. The [quick start](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/blob/gh-pages/downloads/QUICK-START.md) includes official runtime links and troubleshooting.
 
 ### Android
 
