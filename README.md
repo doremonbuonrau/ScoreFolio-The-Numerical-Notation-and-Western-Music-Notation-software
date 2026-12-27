@@ -6,6 +6,10 @@ ScoreFolio brings a score library, offline recognition, a composer, instrument t
 
 [**Open ScoreFolio on iPhone or in your browser**](https://doremonbuonrau.github.io/) · [**All downloads**](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/latest)
 
+## First time installing?
+
+Read the [step-by-step download and setup guide](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/blob/gh-pages/downloads/QUICK-START.md). Windows users should choose the **ScoreFolio-Windows-…zip** release asset, extract it completely and open **ScoreFolio.exe**. The guide includes Microsoft runtime links and troubleshooting. iPhone/iPad users install the public website from Safari.
+
 ## Release 0.4.52
 
 The D.S. return confirmation now shows the original score directly in the review panel. Switch pages, zoom in, and tap a highlighted bar or choose its number before confirming. Use **Show D.S. location** and **Show selected return** to compare both positions. Digital scores without an attached page show a selectable transcription preview. The choice is saved without rescanning; closing and reopening an unfinished import keeps the original available. The confirm button stays visible while the page scrolls.

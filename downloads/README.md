@@ -1,5 +1,7 @@
 # Download ScoreFolio
 
+**New user? [Read the step-by-step setup guide](QUICK-START.md)** for Windows runtime links, Android installation and iPhone Home Screen/offline setup. Choose release assets, not Code → Download ZIP or Source code archives.
+
 | Device | Download | Version |
 | --- | --- | --- |
 | Windows | [Windows ZIP](https://github.com/doremonbuonrau/ScoreFolio-The-Numerical-Notation-and-Western-Music-Notation-software/releases/download/v0.4.52/ScoreFolio-Windows-0.4.52.zip) | 0.4.52 |

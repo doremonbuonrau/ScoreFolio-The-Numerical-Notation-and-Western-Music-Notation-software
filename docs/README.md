@@ -1,5 +1,6 @@
 # ScoreFolio documentation
 
+- [First-time download and setup](../downloads/QUICK-START.md)
 - [Installation and full guide](../README.md)
 - [Downloads](../downloads/)
 - [Screenshot gallery](../screenshots/)
