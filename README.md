@@ -12,6 +12,8 @@ Read the [step-by-step download and setup guide](https://github.com/doremonbuonr
 
 ## Release 0.4.53
 
+Windows installer verification now covers a real isolated guest starting with .NET 4.8 and WebView2 absent: Microsoft runtime installation, the .NET restart/rerun flow, all 309 installed-file hashes, and saved-score retention after upgrade and uninstall/reinstall passed. The applications are unchanged. Read the [test environment and results](downloads/WINDOWS-INSTALL-VERIFICATION.md).
+
 The recommended Windows setup installer checks for .NET Framework 4.8 or a compatible newer version and Microsoft Edge WebView2. Existing runtimes are reused. Microsoft-signed bootstrap installers handle missing runtimes; internet access is needed in that case, and Windows may ask for administrator permission for .NET. If a restart is required, restart Windows and run setup again. ScoreFolio installs for your account, adds a Start menu entry and offers an optional desktop shortcut. Updates and uninstall retain your separate score library and shared Microsoft runtimes. Windows update checking now offers the installer, while older app versions can still download the portable ZIP.
 
 The D.S. return confirmation now shows the original score directly in the review panel. Switch pages, zoom in, and tap a highlighted bar or choose its number before confirming. Use **Show D.S. location** and **Show selected return** to compare both positions. Digital scores without an attached page show a selectable transcription preview. The choice is saved without rescanning; closing and reopening an unfinished import keeps the original available. The confirm button stays visible while the page scrolls.

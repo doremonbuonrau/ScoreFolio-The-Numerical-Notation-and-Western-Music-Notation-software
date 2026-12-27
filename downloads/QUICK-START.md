@@ -22,6 +22,8 @@ The Windows download is unsigned and may show an unknown-publisher warning. If y
 
 The app, sounds and recognition files are bundled. After prerequisites are installed, normal use needs no developer laptop or app server. Your scores are stored separately in `%LOCALAPPDATA%\ScoreFolio\WindowsData`. Updating or uninstalling the program keeps that library and shared Microsoft runtimes. Export backups before moving computers; copying the program folder does not copy your library. To update, close ScoreFolio and run the newer official setup.
 
+The runtime installation, restart and saved-score upgrade/reinstall path has been [verified in an isolated Windows guest](WINDOWS-INSTALL-VERIFICATION.md).
+
 ### Portable Windows ZIP
 
 The **ScoreFolio-Windows-…zip** asset remains available. Right-click it → **Extract All**, then open **ScoreFolio.exe** inside the extracted ScoreFolio folder. Keep App, the DLL files and ScoreFolio.exe.config beside it. If a runtime is missing, install it manually from [Microsoft WebView2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) or [.NET Framework4.8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48), then reopen ScoreFolio. Choose the Runtime on Microsoft's page.
